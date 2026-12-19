@@ -1,16 +1,25 @@
-## Hi there 👋
+# Osman Salih Sağgelen - ossaggelen
 
-<!--
-**ossaggelen/ossaggelen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at Istanbul Technical University (2nd year).
+I write autonomous driving software and websites for the ITU Racing Formula Student team and build small tools for problems I actually run into.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **ITU Racing Formula Student (software team):** ROS 2 autonomous driving modules, C++ simulation and the telemetry pipeline. Team code is private.
+- **Web:** helped launch the official [ITU Racing website](ituracing.com) (Next.js + Sanity CMS) and an internal team portal.
+
+| Project | What it does | Built with |
+|---|---|---|
+| [ITU Net Assistant](https://github.com/ossaggelen/ITU_Net_Assistant) | Windows tray app that watches an unstable dorm Ethernet link, resets the adapter when it drops and keeps a Windows hotspot running for other devices | Python, Win32 APIs via ctypes (IP Helper, WLAN, Event Log), CustomTkinter, PyInstaller |
+
+## Tools
+
+C++ · C · Python · ROS 2 · Next.js · Sanity · Linux (Ubuntu) · Git
+
+## Background
+
+- Completed the 3-year Deneyap Technology Workshops program in highschool (2025)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/osman-salih-sa%C4%9Fgelen-44112b33a/) · [ossaggelen@gmail.com]
